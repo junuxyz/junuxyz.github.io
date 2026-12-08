@@ -26,6 +26,7 @@ disableKinds = ["taxonomy", "term"]
         enable = true
         [markup.goldmark.extensions.passthrough.delimiters]
           block = [['\[', '\]'], ['$$', '$$']]
+          inline = [['\(', '\)'], ['$', '$']]
     [markup.goldmark.renderer]
       unsafe = true
       hardWraps = true
@@ -34,7 +35,7 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   env = "production"
-  description = "Junu Park — projects and essays."
+  description = "Junu Park — personal site and essays."
   author = "Junu Park"
   reading_words_per_minute = 200
 
@@ -51,11 +52,6 @@ disableKinds = ["taxonomy", "term"]
     name = "Home"
     url = "/"
     weight = 10
-  [[menu.main]]
-    identifier = "projects"
-    name = "Projects"
-    url = "/projects/"
-    weight = 20
   [[menu.main]]
     identifier = "blog"
     name = "Essays"

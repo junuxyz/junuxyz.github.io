@@ -7,11 +7,10 @@
 | Route | Source | Purpose |
 | --- | --- | --- |
 | `/` | `content/_index.md` | Main page |
-| `/projects/` | `content/projects/` + `data/projects.toml` | Project portfolio |
-| `/blog/` | `content/blog/` | Non-technical essays |
+| `/blog/` | `content/blog/` | Essays |
 | `/llm-engine/` | `llm-engine/` | Interactive LLM inference engine explainer |
 
-Legacy technical blog posts and standalone pages are preserved under
+Legacy technical blog posts, standalone pages, and project data are preserved under
 `archive/`, which Hugo does not publish.
 
 ## Local development
@@ -38,8 +37,7 @@ The deployment workflow builds the Vite app and copies its output into
 ## Editing
 
 - Home copy: `content/_index.md`
-- Projects: `data/projects.toml`
-- Essays: `content/blog/*.md`
+- Essays: `content/blog/`
 - ML systems notes: [`junuxyz/mlsys-notes`](https://github.com/junuxyz/mlsys-notes)
 - Interactive explainer: `llm-engine/src/`
 - Shared styling: `static/css/main.css`

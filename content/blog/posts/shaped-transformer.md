@@ -2,6 +2,7 @@
 title = "Shaped Transformer"
 date = 2025-09-15T07:39:43+09:00
 draft = false
+math = true
 categories = ['ML']
 tags = ['Transformer']
 +++

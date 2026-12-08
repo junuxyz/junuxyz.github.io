@@ -35,7 +35,7 @@ body.home-page {
     line-height: 1.7;
     color: var(--text);
     font-size: clamp(1.075rem, 1.25vw, 1.2rem);
-    text-align: center;
+    text-align: left;
     text-wrap: pretty;
 }
 
@@ -53,13 +53,18 @@ body.home-page {
     color: var(--text);
 }
 
+/* The first line of _index.md is the name */
+.researcher-container > p:first-child {
+    text-align: center;
+}
+
 .researcher-container ul {
     margin: 0.75rem 0 0;
     padding: 0;
     list-style: none;
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
+    justify-content: flex-start;
     gap: 0.4rem 1.25rem;
 }
 

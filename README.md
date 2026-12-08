@@ -5,8 +5,7 @@ Personal Hugo site for Junu Park.
 Public sections:
 
 - `/` — home
-- `/projects/` — personal projects and open-source work
-- `/blog/` — non-technical essays
+- `/blog/` — essays
 - `/llm-engine/` — interactive end-to-end LLM inference engine explainer
 
 ML systems learning notes remain in
