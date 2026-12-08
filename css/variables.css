@@ -2,12 +2,12 @@
     color-scheme: dark;
 
     /* Dark theme */
-    --bg: #090b0a;
-    --text: #e8ebe8;
+    --bg: #000000;
+    --text: #ffffff;
     --text-muted: #9da39f;
-    --accent: #a9d6ee;
-    --accent-hover: #cfe8f6;
-    --accent-soft: #203944;
+    --accent: #ffffff;
+    --accent-hover: #ffffff;
+    --accent-soft: #555555;
     --border: #2d3230;
     --border-light: #414845;
     --success: #76c893;
