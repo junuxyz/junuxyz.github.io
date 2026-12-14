@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Mon, 15 Sep 2025 07:39:43 +0900</lastBuildDate>
+			<lastBuildDate>Sat, 08 Aug 2026 09:00:00 +0900</lastBuildDate>
 		
 			<atom:link href="https://junupark.xyz/blog/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Inference will become a commodity</title>
+				<link>https://junupark.xyz/blog/inference-will-become-a-commodity/</link>
+				<pubDate>Sat, 08 Aug 2026 09:00:00 +0900</pubDate>
+				<guid>https://junupark.xyz/blog/inference-will-become-a-commodity/</guid>
+				<description>&lt;p&gt;I’ve just read a really &lt;a href=&#34;https://x.com/lightseekorg/status/2085530676108157425&#34;&gt;interesting article&lt;/a&gt; from the &lt;a href=&#34;https://x.com/lightseekorg&#34;&gt;LightSeek Foundation&lt;/a&gt;, and here are some of my thoughts after reading it. This is non-technical, just me yapping my afterthoughts.&lt;/p&gt;&#xA;&lt;h2 id=&#34;summary&#34;&gt;Summary&lt;/h2&gt;&#xA;&lt;p&gt;In the past, having a strong proprietary inference engine itself could be a meaningful moat. Techniques like continuous batching, PagedAttention, speculative decoding, better kernels, quantization, and later P/D disaggregation were difficult enough that strong in-house engineering could genuinely differentiate a provider.&lt;/p&gt;&#xA;&lt;p&gt;Now this advantage is shrinking. Many of these techniques are now widely understood and mostly available in open-source engines like vLLM and SGLang, which are already &lt;a href=&#34;https://x.com/cHHillee/status/1949331629035712981&#34;&gt;very capable&lt;/a&gt;. Building a fully independent inference engine therefore gives much less advantage than it used to.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Shaped Transformer</title>
 				<link>https://junupark.xyz/blog/shaped-transformer/</link>
