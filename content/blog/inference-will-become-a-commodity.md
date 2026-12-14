@@ -45,3 +45,5 @@ For example, I bet that making better use of serving pods will become more impor
 I still haven’t fully organized my thoughts on how the software moat is actually changing (or whether much of one remains), but my current guess is that the remaining advantage will come from much tighter coupling with hardware, including networking, memory hierarchy, and accelerator runtimes and operating systems. But I definitely should think more about this and maybe share in a future post.
 
 Anyways, this was a great read to review the history of the rapid growth of inference and where it is heading. Highly recommend reading the original piece and would love to hear other people's thoughts.
+
+[Originally posted on X](https://x.com/junupark_/status/2085748783057699251).
